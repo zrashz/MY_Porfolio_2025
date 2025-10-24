@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const downloadBtn = document.querySelector('.btn');
     
     downloadBtn.addEventListener('click', function() {
-        const cvPath = 'CV/Rashmi Kaveesha CV.pdf';
+        const cvPath = 'Cv/Rashmi Kaveesha CV.pdf';
         
         // Create a temporary link element
         const link = document.createElement('a');
