@@ -97,5 +97,23 @@ resumeBtns.forEach((btn, idx) => {
     });
 });
 
+document.addEventListener('DOMContentLoaded', function() {
+    const downloadBtn = document.querySelector('.btn');
+    
+    downloadBtn.addEventListener('click', function() {
+        const cvPath = 'CV/Rashmi Kaveesha CV.pdf';
+        
+        // Create a temporary link element
+        const link = document.createElement('a');
+        link.href = cvPath;
+        link.download = 'Rashmi Kaveesha CV.pdf';
+        
+        // Append to body, click, and remove
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    });
+});
+
 
 
